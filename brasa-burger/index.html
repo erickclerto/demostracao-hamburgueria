@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRASA BURGER | Cardápio digital</title>
+<meta name="description" content="Cardápio digital da BRASA BURGER: hambúrgueres artesanais, combos, porções e bebidas. Monte seu pedido e finalize pelo WhatsApp.">
+<meta name="theme-color" content="#151515">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F07828'/%3E%3Cpath d='M6 15a10 8 0 0 1 20 0z' fill='%23151515'/%3E%3Crect x='6' y='17' width='20' height='3' rx='1.5' fill='%23F5B544'/%3E%3Crect x='6' y='22' width='20' height='4' rx='2' fill='%23151515'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo">Projeto demonstrativo desenvolvido pela <strong>Omnia Solvere</strong>. Estabelecimento fictício.</div>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#topo" aria-label="BRASA BURGER"><span class="mark" aria-hidden="true"></span>BRASA <b>BURGER</b></a>
+    <button class="cart-btn" id="open-cart" aria-label="Abrir pedido">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2M9 20h.01M17 20h.01"/></svg>
+      <span>Meu pedido</span><em id="cart-count">0</em>
+    </button>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <h1>O sabor que merece sua fome.</h1>
+        <p>Hambúrgueres artesanais, combos e porções preparados na hora. Escolha, monte seu pedido e finalize pelo WhatsApp.</p>
+        <a class="btn" href="#cardapio">Ver cardápio</a>
+        <ul class="info">
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Todos os dias, das 18h às 23h30</li>
+          <li><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Entrega e retirada</li>
+        </ul>
+      </div>
+      <div class="hero-img" id="hero-img"></div>
+    </div>
+  </section>
+
+  <section class="menu" id="cardapio">
+    <div class="wrap">
+      <h2>Cardápio</h2>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Categorias"></div>
+      <div id="grid" class="grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <strong>BRASA BURGER</strong> — O sabor que merece sua fome.<br>
+    Projeto demonstrativo desenvolvido pela Omnia Solvere. Nome, produtos, preços e telefone são fictícios.
+  </div>
+</footer>
+
+<div class="ov" id="ov" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Seu pedido" aria-hidden="true">
+  <div class="d-head"><h3>Seu pedido</h3><button id="close-cart" aria-label="Fechar">&times;</button></div>
+  <div class="d-body" id="d-body"></div>
+  <div class="d-foot" id="d-foot"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
